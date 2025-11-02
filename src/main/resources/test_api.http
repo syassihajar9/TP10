@@ -1,0 +1,34 @@
+### (A) Lister (JSON)
+GET http://localhost:8080/accounts
+Accept: application/json
+
+### (B) Lister (XML)
+GET http://localhost:8080/accounts
+Accept: application/xml
+
+### (C) Ajouter
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Accept: application/json
+
+{
+  "solde": 7113.18,
+  "type": "COURANT"
+}
+
+### (D) Récupérer par ID (ex: 1)
+GET http://localhost:8080/accounts/1
+Accept: application/json
+
+### (E) Modifier (ex: 1)
+PUT http://localhost:8080/accounts/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "solde": 8908.20,
+  "type": "EPARGNE"
+}
+
+### (F) Supprimer (ex: 1)
+DELETE http://localhost:8080/accounts/1
